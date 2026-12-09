@@ -1,0 +1,10 @@
+{
+  "title": "python-starter",
+  "description": "Python project starter managed with Poetry.",
+  "navigation": {
+    "Overview": "#overview",
+    "Development": "#development",
+    "Issues": "https://github.com/phenix3443/python-starter/issues"
+  },
+  "badges": []
+}
